@@ -1,8 +1,8 @@
-Project Name : Sport Connect
+Project Name : Sports Connect
 
 Project Description : This project is to create a Web application that will connect sportsmen and women together. Those who wants to play one game or more and they don't know or have who to play with. This system link them with partners that have the same interest.
 
-Technology Stack : This application will make use of HTML, CSS, Javascripts or Booststrap.
+Technology Stack : This application will make use of HTML, CSS, Javascripts or Booststrap, React .
 
 **USER STORY**
 Who is this application for : From project the description, This application is useful for sportsmen and women that is willing to play game with other sportsmen or users. Even without seeing each other before.
